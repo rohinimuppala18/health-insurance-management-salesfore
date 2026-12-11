@@ -184,32 +184,6 @@ The Salesforce dashboard includes:
 
 ---
 
-## Application Screenshots
-
-Screenshots of the implemented Salesforce application and its features will be added below.
-
-### Application Home
-![Application Home](screenshots/application-home.png)
-
-### Data Model – Schema Builder
-![Data Model](screenshots/data-model.png)
-
-### Pre-Authorization Record
-![Pre-Authorization](screenshots/pre-authorization.png)
-
-### Automation – Screen Flow
-![Screen Flow](screenshots/screen-flow.png)
-
-### Apex Validation
-![Apex Validation](screenshots/apex-validation.png)
-
-### Lightning Web Component
-![LWC Dashboard](screenshots/lwc-dashboard.png)
-
-### Reports and Analytics
-![Salesforce Dashboard](screenshots/dashboard.png)
-
----
 
 ## Project Repository Structure
 
